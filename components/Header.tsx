@@ -19,8 +19,8 @@ function Header() {
     { title: "Contact", icon: <MailIcon />, href: "#contact" },
   ];
   return (
-    <header className="fixed bottom-5 inset-x-0 sm:px-0 z-50">
-      <div className="flex items-center justify-center w-full relative">
+    <header className="fixed bottom-5 inset-x-0 w-full sm:px-0 z-50">
+      <div className="flex flex-col items-center justify-center w-full px-4">
         <FloatingDock mobileClassName="translate-y-20" items={links} />
       </div>
     </header>
